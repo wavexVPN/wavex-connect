@@ -48,6 +48,8 @@ In the app: **Settings → Remove the WAVEX service**, then delete the folder.
 
 ## Feedback
 
+Privacy: [PRIVACY.md](PRIVACY.md) (the app collects nothing and sends nothing to WAVEINNO).
+
 Report problems in [Issues](https://github.com/wavexVPN/wavex-connect/issues). Security issues: see the
 [WAVEX security policy](https://github.com/wavexVPN/wavex/security/policy).
 
