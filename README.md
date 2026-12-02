@@ -1,10 +1,10 @@
 # WAVEX Connect
 
-The app for [WAVEX](https://github.com/wavexVPN/wavex), the open-source post-quantum VPN protocol.
+The app for [WAVEX](https://github.com/wavexVPN/wavex), the source-available post-quantum VPN protocol.
 **Open Networking. Private by Design.**
 
-This repository holds the **downloads**. The protocol and the SDK the app is built on are open source:
-[wavex](https://github.com/wavexVPN/wavex) (core, gateway, CLI) and [wavex-sdk](https://github.com/wavexVPN/wavex-sdk).
+This repository holds the **downloads**. The protocol's source is public at
+[wavex](https://github.com/wavexVPN/wavex) (core, gateway, CLI); the SDK the app is built on is at [wavex-sdk](https://github.com/wavexVPN/wavex-sdk).
 
 ## Download
 
