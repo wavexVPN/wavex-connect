@@ -28,7 +28,8 @@ Don't have a server? Run your own in a few minutes: see [Run your own server](ht
 ## What it does
 
 - All traffic through the tunnel, or only the server's network
-- Kill switch: nothing leaves the PC outside the tunnel while it's on (also if the app crashes)
+- Kill switch: while connected, nothing leaves the PC outside the tunnel, even when the server stops answering.
+  It runs in the background service, so closing the window doesn't switch it off
 - DNS and IPv6 leak protection
 - Several servers: import, rename, remove, switch in one click
 - Live speed, data used and connection details
