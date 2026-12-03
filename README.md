@@ -55,6 +55,7 @@ Both kinds sit side by side in the connection list; switch between them in one c
 - **DNS and IPv6 leak protection**
 - **Keeps protecting from the tray:** closing the window while connected leaves the tunnel up; one copy runs at a time
 - **Disconnect remotely:** "Disconnect remotely" in the WaveVPN portal disconnects this PC within seconds
+- **See your server:** while connected with WaveVPN, the exact server you're on (e.g. `in-mum-03.vpn.wavevpn.me`) shows under the location
 - **Several servers:** import, rename, remove and switch; live speed, data used and connection details
 
 ## Verify a download
@@ -62,7 +63,7 @@ Both kinds sit side by side in the connection list; switch between them in one c
 Each release lists the SHA-256 of its zip in `SHA256SUMS`:
 
 ```powershell
-Get-FileHash .\WAVEX-Connect-0.1.1-windows-amd64.zip -Algorithm SHA256
+Get-FileHash .\WAVEX-Connect-0.1.2-windows-amd64.zip -Algorithm SHA256
 ```
 
 ## Remove it
