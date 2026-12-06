@@ -45,6 +45,12 @@ there; their own privacy policy applies. WAVEX gateways keep no traffic logs by 
 
 Uninstalling the app removes the service; you can delete the folders above to remove everything else.
 
+**On Android** the same things stay in the app's private storage, which other apps can't read: device files,
+settings and a short log (never keys or traffic). The WaveVPN sign-in token and the phone's WaveVPN key are
+encrypted with a key held in the Android Keystore. Backups and phone-to-phone transfers leave all of it out.
+The device description sent to gateways reads like "Android 13 · WAVEX Connect 1.0.0", and the phone's name in
+your WaveVPN devices is the one Android shows. Uninstalling the app removes everything.
+
 ## Children
 
 The app is not directed at children and collects no personal information from anyone beyond what a WaveVPN
